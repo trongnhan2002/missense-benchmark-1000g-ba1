@@ -47,7 +47,7 @@ AF_BIN_COLORS = ["#0072B2", "#56B4E9", "#009E73", "#E69F00", "#D55E00"]
 ATTRITION_STAGES = [
     ("1. Raw Variants\n(1000G 30x, 23 Chrs)", 128_534_756),
     ("2. Coding-Sequence SNVs\n(2,504 Unrelated, PASS)", 1_181_873),
-    ("3. Unique Missense\n(MANE Select Canonical)", 630_351),
+    ("3. Unique Missense\n(71.86% MANE Select)", 630_351),
     ("4. Complete-Case Set\n(AM + ESM1b + REVEL)", 594_437),
     ("5. Common Benign BA1\n(AF > 5%, 5-Pop Union)", 33_363),
 ]

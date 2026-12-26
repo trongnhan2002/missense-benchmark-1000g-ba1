@@ -22,10 +22,10 @@ This repository provides the complete reproducible bioinformatics pipeline, stan
 | Unique canonical missense variants (`MANE Select` priority: **71.86%**) | **630,351** across **18,326** genes |
 | Complete-Case set (scored by all 3 AI models) | **594,437** (**94.30%**) |
 | Model coverage on unique missense variants | AlphaMissense **100.00%** \| ESM1b **99.51%** \| REVEL **94.43%** |
-| Common benign **BA1** (`AF > 5%`) union across 5 superpopulations | **33,363** unique variants (**102,812** superpopulation rows) |
+| Common benign **BA1** (`AF > 5%`) union across 5 superpopulations | **33,363** unique variants (**30,790** Complete-Case; **102,812** superpopulation rows) |
 | BA1 variants absent from ClinVar (`fileDate=2026-12-21`) | **65.24%** (65.76% in AFR to 68.87% in EUR/SAS) |
 | Default BA1 Complete-Case FPR range across 5 superpopulations | **ESM1b**: 11.16%–11.63% \| **AlphaMissense**: 2.11%–2.47% \| **REVEL ≥ 0.50**: 1.47%–1.55% \| **REVEL ≥ 0.75**: 0.21%–0.27% |
-| Mean FPR reduction under ClinGen SVI `PP3` thresholds (vs. Default) | `PP3_Supporting+`: **60.9%–82.9%** \| `PP3_Moderate+`: **86.1%–94.2%** \| `PP3_Strong`: **95.3%–98.9%** |
+| Mean FPR reduction under ClinGen SVI `PP3` thresholds (vs. Default) | `PP3_Supporting+ (+1 pt)`: **60.9%–82.9%** \| `PP3_Moderate+ (+2 pts)`: **86.1%–94.2%** \| `+3 pts`: **95.3%–98.3%** \| `PP3_Strong (+4 pts)`: **98.1%–98.9%** |
 | Primary Fisher exact tests across 5 superpopulations vs. EUR (48 Default + 80 ClinGen SVI) | **0 / 128** significant at BH-FDR < 0.05 |
 | Genome-wide discordant variants (Complete-Case) | **169,253** (**28.47%**; Fleiss' $\kappa$ = **0.3540**) |
 | BA1 discordant variants (Complete-Case, union of 5 superpopulations) | **4,325** (**74.22%** [3,210] ESM1b-only false positives) |
@@ -179,19 +179,19 @@ Execute the six cleaned notebooks in `notebooks/` sequentially:
 
 | Model | Score Polarity | Default Pathogenic Cutoff | ClinGen SVI `PP3` Calibrated Cutoffs |
 |---|---|---|---|
-| **AlphaMissense v1.0** | Higher = more pathogenic | $\ge 0.564$ | Supporting $\ge 0.792$ \| Moderate $\ge 0.906$ \| Strong $\ge 0.972$ \| Very Strong $\ge 0.990$ |
-| **ESM1b v1.0** | More negative = more pathogenic | $\le -7.5$ | Supporting $\le -10.7$ \| Moderate $\le -12.2$ \| Strong $\le -14.0$ |
-| **REVEL v1.3** | Higher = more pathogenic | $\ge 0.50$ (Standard) / $\ge 0.75$ (High-Spec.) | Supporting $\ge 0.644$ \| Moderate $\ge 0.773$ \| Strong $\ge 0.932$ |
+| **AlphaMissense v1.0** | Higher = more pathogenic | $\ge 0.564$ | Supporting (+1 pt) $\ge 0.792$ \| Moderate (+2 pts) $\ge 0.906$ \| +3 pts $\ge 0.972$ \| Strong (+4 pts) $\ge 0.990$ |
+| **ESM1b v1.0** | More negative = more pathogenic | $\le -7.5$ | Supporting (+1 pt) $\le -10.7$ \| Moderate (+2 pts) $\le -12.2$ \| +3 pts $\le -14.0$ |
+| **REVEL v1.3** | Higher = more pathogenic | $\ge 0.50$ (Standard) / $\ge 0.75$ (High-Spec.) | Supporting (+1 pt) $\ge 0.644$ \| Moderate (+2 pts) $\ge 0.773$ \| Strong (+4 pts) $\ge 0.932$ |
 
 ---
 
 ## 7. Authors, Licensing & Citation
 
 ### Authors & Affiliations
-- **NHAN TRAN TRONG LE**¹\* (Corresponding Author; Email: `lttnhan.ths.xnyh25@ump.edu.vn`; ORCID: [0009-0009-2448-2896](https://orcid.org/0009-0009-2448-2896)), **DONG THI THANH DO**¹, **HUYNH LY NHU NGUYEN**¹, **VINH PHU DO**³, **DUC KIEN NGO**¹˒²
+- **NHAN TRAN TRONG LE**¹\* (Corresponding Author; Email: `lttnhan.ths.xnyh25@ump.edu.vn`; ORCID: [0009-0009-2448-2896](https://orcid.org/0009-0009-2448-2896)), **DONG THI THANH DO**¹, **HUYNH LY NHU NGUYEN**¹, **VINH PHU DO**², **DUC KIEN NGO**¹˒³
   1. University of Medicine and Pharmacy at Ho Chi Minh City, Ho Chi Minh City, Vietnam
-  2. Thong Nhat Hospital, Ho Chi Minh City, Vietnam
-  3. Nguyen Tat Thanh University, Ho Chi Minh City, Vietnam
+  2. Nguyen Tat Thanh University, Ho Chi Minh City, Vietnam
+  3. Thong Nhat Hospital, Ho Chi Minh City, Vietnam
 
 ### Licensing & Citation
 - **Source Code (`notebooks/`, `scripts/`, `environment/`):** Released under the [MIT License](LICENSE).
