@@ -2,6 +2,7 @@
 
 **Multi-Ancestry Evaluation of Inter-Model Concordance and False-Positive Rates of AlphaMissense, ESM1b, and REVEL on Common Benign (BA1) Missense Variants**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25650943.svg)](https://doi.org/10.5281/zenodo.25650943)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Reference Genome: GRCh38](https://img.shields.io/badge/Genome-GRCh38%2Fhg38-brightgreen.svg)](#reference-datasets--direct-download-links)
 [![ClinVar Snapshot](https://img.shields.io/badge/ClinVar-2026--12--21-orange.svg)](environment/tools_versions.txt)
@@ -195,4 +196,8 @@ Execute the six cleaned notebooks in `notebooks/` sequentially:
 ### Licensing & Citation
 - **Source Code (`notebooks/`, `scripts/`, `environment/`):** Released under the [MIT License](LICENSE).
 - **Source Data & Figures (`source_data/`, `figures/`):** Released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (attribution required).
-- **Citation:** See [CITATION.cff](CITATION.cff) for machine-readable citation metadata (GitHub "Cite this repository" & FORCE11 compliant).
+- **Zenodo Archive (Permanent DOI):**
+  - **Version `v1.0.0` DOI:** [`10.5281/zenodo.25650943`](https://doi.org/10.5281/zenodo.25650943) (Record: [zenodo.org/records/25650943](https://zenodo.org/records/25650943))
+  - **Concept DOI (all versions):** [`10.5281/zenodo.25650942`](https://doi.org/10.5281/zenodo.25650942)
+- **Citation:** See [CITATION.cff](CITATION.cff) for machine-readable citation metadata (GitHub "Cite this repository" & FORCE11 compliant), or cite as:
+  > Le Tran Trong, N., Do Thi Thanh, D., Nguyen Ly Nhu, H., Do Phu, V., & Ngo Kien, D. (2026). *missense-benchmark-1000g-ba1: Multi-Ancestry Concordance and False-Positive Rate Evaluation of AlphaMissense, ESM1b, and REVEL on Common Benign (BA1) Missense Variants* (Version v1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25650943

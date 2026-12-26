@@ -4,8 +4,17 @@ message: "If you use this pipeline, source data, or visualization scripts in you
 type: software
 version: "1.0.0"
 date-released: "2026-12-26"
+doi: "10.5281/zenodo.25650943"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25650943"
+    description: "Zenodo archived release v1.0.0"
+  - type: doi
+    value: "10.5281/zenodo.25650942"
+    description: "Zenodo concept DOI representing all versions"
 license: MIT
 repository-code: "https://github.com/trongnhan2002/missense-benchmark-1000g-ba1"
+url: "https://zenodo.org/records/25650943"
 keywords:
   - AlphaMissense
   - ESM1b
