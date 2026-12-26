@@ -1,4 +1,4 @@
-Superpopulation_Group,Total_Polymorphic_N,VeryRare_lt0.1pct_N,VeryRare_lt0.1pct_Pct,Rare_0.1_to_1pct_N,Rare_0.1_to_1pct_Pct,LowFreq_1_to_5pct_N,LowFreq_1_to_5pct_Pct,Common_5_to_20pct_N,Common_5_to_20pct_Pct,VeryCommon_ge20pct_N,VeryCommon_ge20pct_Pct
+Superpopulation_Group,Total_Missense_Variants_N,VeryRare_lt0.1pct_N,VeryRare_lt0.1pct_Pct,Rare_0.1_to_1pct_N,Rare_0.1_to_1pct_Pct,LowFreq_1_to_5pct_N,LowFreq_1_to_5pct_Pct,Common_5_to_20pct_N,Common_5_to_20pct_Pct,VeryCommon_ge20pct_N,VeryCommon_ge20pct_Pct
 AFR,243072,123270,50.71,69992,28.79,24494,10.08,13671,5.62,11645,4.79
 AMR,150100,0,0,116400,77.55,13856,9.23,8605,5.73,11239,7.49
 EAS,163706,94513,57.73,41632,25.43,9075,5.54,7159,4.37,11327,6.92

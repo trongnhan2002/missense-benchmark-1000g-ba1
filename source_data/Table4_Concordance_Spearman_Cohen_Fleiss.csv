@@ -1,34 +1,34 @@
 Metric_Type,Scope,Superpopulation_Group,Models_or_Pair,N_Variants,Fleiss_Kappa,Unanimous_Agreement_Pct,Any_Discordance_Pct,Unanimous_Benign_N,Unanimous_Pathogenic_N,Discordant_N,Spearman_Rho_Aligned,Spearman_P_Value,Cohens_Kappa,Exact_Agreement_Pct,Binary_Discordance_Pct,Both_Pathogenic_N,Both_Benign_N,Model1_Only_Patho_N,Model2_Only_Patho_N
-MultiModel_Fleiss_Kappa,1_All_Polymorphic_CompleteCase,ALL,AlphaMissense + ESM1b + REVEL,594437,0.354,71.527,28.473,392951,32233,169253,NA,NA,NA,NA,NA,NA,NA,NA,NA
-MultiModel_Fleiss_Kappa,1_All_Polymorphic_CompleteCase,AFR,AlphaMissense + ESM1b + REVEL,225164,0.3324,74.536,25.464,158766,9063,57335,NA,NA,NA,NA,NA,NA,NA,NA,NA
-MultiModel_Fleiss_Kappa,1_All_Polymorphic_CompleteCase,AMR,AlphaMissense + ESM1b + REVEL,138537,0.3279,75.373,24.627,99257,5162,34118,NA,NA,NA,NA,NA,NA,NA,NA,NA
-MultiModel_Fleiss_Kappa,1_All_Polymorphic_CompleteCase,EAS,AlphaMissense + ESM1b + REVEL,151381,0.3498,73,27,103124,7384,40873,NA,NA,NA,NA,NA,NA,NA,NA,NA
-MultiModel_Fleiss_Kappa,1_All_Polymorphic_CompleteCase,EUR,AlphaMissense + ESM1b + REVEL,139470,0.3541,73.363,26.637,95528,6791,37151,NA,NA,NA,NA,NA,NA,NA,NA,NA
-MultiModel_Fleiss_Kappa,1_All_Polymorphic_CompleteCase,SAS,AlphaMissense + ESM1b + REVEL,158318,0.3438,73.428,26.572,109021,7228,42069,NA,NA,NA,NA,NA,NA,NA,NA,NA
+MultiModel_Fleiss_Kappa,1_All_Missense_CompleteCase,ALL,AlphaMissense + ESM1b + REVEL,594437,0.354,71.527,28.473,392951,32233,169253,NA,NA,NA,NA,NA,NA,NA,NA,NA
+MultiModel_Fleiss_Kappa,1_All_Missense_CompleteCase,AFR,AlphaMissense + ESM1b + REVEL,225164,0.3324,74.536,25.464,158766,9063,57335,NA,NA,NA,NA,NA,NA,NA,NA,NA
+MultiModel_Fleiss_Kappa,1_All_Missense_CompleteCase,AMR,AlphaMissense + ESM1b + REVEL,138537,0.3279,75.373,24.627,99257,5162,34118,NA,NA,NA,NA,NA,NA,NA,NA,NA
+MultiModel_Fleiss_Kappa,1_All_Missense_CompleteCase,EAS,AlphaMissense + ESM1b + REVEL,151381,0.3498,73,27,103124,7384,40873,NA,NA,NA,NA,NA,NA,NA,NA,NA
+MultiModel_Fleiss_Kappa,1_All_Missense_CompleteCase,EUR,AlphaMissense + ESM1b + REVEL,139470,0.3541,73.363,26.637,95528,6791,37151,NA,NA,NA,NA,NA,NA,NA,NA,NA
+MultiModel_Fleiss_Kappa,1_All_Missense_CompleteCase,SAS,AlphaMissense + ESM1b + REVEL,158318,0.3438,73.428,26.572,109021,7228,42069,NA,NA,NA,NA,NA,NA,NA,NA,NA
 MultiModel_Fleiss_Kappa,2_Common_BA1_CompleteCase (AF>5%),ALL,AlphaMissense + ESM1b + REVEL,19111,0.166,88.42,11.58,16811,87,2213,NA,NA,NA,NA,NA,NA,NA,NA,NA
 MultiModel_Fleiss_Kappa,2_Common_BA1_CompleteCase (AF>5%),AFR,AlphaMissense + ESM1b + REVEL,23171,0.1554,87.748,12.252,20233,99,2839,NA,NA,NA,NA,NA,NA,NA,NA,NA
 MultiModel_Fleiss_Kappa,2_Common_BA1_CompleteCase (AF>5%),AMR,AlphaMissense + ESM1b + REVEL,18060,0.1701,88.029,11.971,15813,85,2162,NA,NA,NA,NA,NA,NA,NA,NA,NA
 MultiModel_Fleiss_Kappa,2_Common_BA1_CompleteCase (AF>5%),EAS,AlphaMissense + ESM1b + REVEL,16829,0.1778,88.157,11.843,14752,84,1993,NA,NA,NA,NA,NA,NA,NA,NA,NA
 MultiModel_Fleiss_Kappa,2_Common_BA1_CompleteCase (AF>5%),EUR,AlphaMissense + ESM1b + REVEL,17700,0.1687,87.972,12.028,15484,87,2129,NA,NA,NA,NA,NA,NA,NA,NA,NA
 MultiModel_Fleiss_Kappa,2_Common_BA1_CompleteCase (AF>5%),SAS,AlphaMissense + ESM1b + REVEL,17997,0.1671,88.126,11.874,15777,83,2137,NA,NA,NA,NA,NA,NA,NA,NA,NA
-Pairwise_Spearman_Cohens_Kappa,1_All_Polymorphic_CompleteCase,ALL,AlphaMissense vs ESM1b,594437,NA,NA,NA,NA,NA,NA,0.5822,0,0.3607,78.036,21.964,58938,404936,17416,113147
-Pairwise_Spearman_Cohens_Kappa,1_All_Polymorphic_CompleteCase,ALL,AlphaMissense vs REVEL,594437,NA,NA,NA,NA,NA,NA,0.5732,0,0.4157,87.332,12.668,35860,483272,40494,34811
-Pairwise_Spearman_Cohens_Kappa,1_All_Polymorphic_CompleteCase,ALL,ESM1b vs REVEL,594437,NA,NA,NA,NA,NA,NA,0.5224,0,0.3429,77.687,22.313,55059,406740,117026,15612
-Pairwise_Spearman_Cohens_Kappa,1_All_Polymorphic_CompleteCase,AFR,AlphaMissense vs ESM1b,225164,NA,NA,NA,NA,NA,NA,0.5751,0,0.3373,79.907,20.093,17242,162679,5334,39909
-Pairwise_Spearman_Cohens_Kappa,1_All_Polymorphic_CompleteCase,AFR,AlphaMissense vs REVEL,225164,NA,NA,NA,NA,NA,NA,0.5307,0,0.4035,89.52,10.48,10113,191453,12463,11135
-Pairwise_Spearman_Cohens_Kappa,1_All_Polymorphic_CompleteCase,AFR,ESM1b vs REVEL,225164,NA,NA,NA,NA,NA,NA,0.4903,0,0.3222,79.646,20.354,16285,163050,40866,4963
-Pairwise_Spearman_Cohens_Kappa,1_All_Polymorphic_CompleteCase,AMR,AlphaMissense vs ESM1b,138537,NA,NA,NA,NA,NA,NA,0.5831,0,0.3328,80.467,19.533,9957,101519,3178,23883
-Pairwise_Spearman_Cohens_Kappa,1_All_Polymorphic_CompleteCase,AMR,AlphaMissense vs REVEL,138537,NA,NA,NA,NA,NA,NA,0.5209,0,0.4002,90.025,9.975,5768,118950,7367,6452
-Pairwise_Spearman_Cohens_Kappa,1_All_Polymorphic_CompleteCase,AMR,ESM1b vs REVEL,138537,NA,NA,NA,NA,NA,NA,0.4779,0,0.3176,80.254,19.746,9352,101829,24488,2868
-Pairwise_Spearman_Cohens_Kappa,1_All_Polymorphic_CompleteCase,EAS,AlphaMissense vs ESM1b,151381,NA,NA,NA,NA,NA,NA,0.5957,0,0.3535,78.907,21.093,13538,105912,4014,27917
-Pairwise_Spearman_Cohens_Kappa,1_All_Polymorphic_CompleteCase,EAS,AlphaMissense vs REVEL,151381,NA,NA,NA,NA,NA,NA,0.5603,0,0.416,88.378,11.622,8163,125625,9389,8204
-Pairwise_Spearman_Cohens_Kappa,1_All_Polymorphic_CompleteCase,EAS,ESM1b vs REVEL,151381,NA,NA,NA,NA,NA,NA,0.5129,0,0.3405,78.715,21.285,12800,106359,28655,3567
-Pairwise_Spearman_Cohens_Kappa,1_All_Polymorphic_CompleteCase,EUR,AlphaMissense vs ESM1b,139470,NA,NA,NA,NA,NA,NA,0.5985,0,0.3612,79.283,20.717,12565,98011,3660,25234
-Pairwise_Spearman_Cohens_Kappa,1_All_Polymorphic_CompleteCase,EUR,AlphaMissense vs REVEL,139470,NA,NA,NA,NA,NA,NA,0.5562,0,0.4226,88.574,11.426,7556,115978,8669,7267
-Pairwise_Spearman_Cohens_Kappa,1_All_Polymorphic_CompleteCase,EUR,ESM1b vs REVEL,139470,NA,NA,NA,NA,NA,NA,0.5123,0,0.339,78.869,21.131,11575,98423,26224,3248
-Pairwise_Spearman_Cohens_Kappa,1_All_Polymorphic_CompleteCase,SAS,AlphaMissense vs ESM1b,158318,NA,NA,NA,NA,NA,NA,0.5885,0,0.3454,79.136,20.864,13379,111908,4049,28982
-Pairwise_Spearman_Cohens_Kappa,1_All_Polymorphic_CompleteCase,SAS,AlphaMissense vs REVEL,158318,NA,NA,NA,NA,NA,NA,0.5524,0,0.4085,88.649,11.351,8032,132316,9396,8574
-Pairwise_Spearman_Cohens_Kappa,1_All_Polymorphic_CompleteCase,SAS,ESM1b vs REVEL,158318,NA,NA,NA,NA,NA,NA,0.507,0,0.3383,79.069,20.931,12915,112266,29446,3691
+Pairwise_Spearman_Cohens_Kappa,1_All_Missense_CompleteCase,ALL,AlphaMissense vs ESM1b,594437,NA,NA,NA,NA,NA,NA,0.5822,0,0.3607,78.036,21.964,58938,404936,17416,113147
+Pairwise_Spearman_Cohens_Kappa,1_All_Missense_CompleteCase,ALL,AlphaMissense vs REVEL,594437,NA,NA,NA,NA,NA,NA,0.5732,0,0.4157,87.332,12.668,35860,483272,40494,34811
+Pairwise_Spearman_Cohens_Kappa,1_All_Missense_CompleteCase,ALL,ESM1b vs REVEL,594437,NA,NA,NA,NA,NA,NA,0.5224,0,0.3429,77.687,22.313,55059,406740,117026,15612
+Pairwise_Spearman_Cohens_Kappa,1_All_Missense_CompleteCase,AFR,AlphaMissense vs ESM1b,225164,NA,NA,NA,NA,NA,NA,0.5751,0,0.3373,79.907,20.093,17242,162679,5334,39909
+Pairwise_Spearman_Cohens_Kappa,1_All_Missense_CompleteCase,AFR,AlphaMissense vs REVEL,225164,NA,NA,NA,NA,NA,NA,0.5307,0,0.4035,89.52,10.48,10113,191453,12463,11135
+Pairwise_Spearman_Cohens_Kappa,1_All_Missense_CompleteCase,AFR,ESM1b vs REVEL,225164,NA,NA,NA,NA,NA,NA,0.4903,0,0.3222,79.646,20.354,16285,163050,40866,4963
+Pairwise_Spearman_Cohens_Kappa,1_All_Missense_CompleteCase,AMR,AlphaMissense vs ESM1b,138537,NA,NA,NA,NA,NA,NA,0.5831,0,0.3328,80.467,19.533,9957,101519,3178,23883
+Pairwise_Spearman_Cohens_Kappa,1_All_Missense_CompleteCase,AMR,AlphaMissense vs REVEL,138537,NA,NA,NA,NA,NA,NA,0.5209,0,0.4002,90.025,9.975,5768,118950,7367,6452
+Pairwise_Spearman_Cohens_Kappa,1_All_Missense_CompleteCase,AMR,ESM1b vs REVEL,138537,NA,NA,NA,NA,NA,NA,0.4779,0,0.3176,80.254,19.746,9352,101829,24488,2868
+Pairwise_Spearman_Cohens_Kappa,1_All_Missense_CompleteCase,EAS,AlphaMissense vs ESM1b,151381,NA,NA,NA,NA,NA,NA,0.5957,0,0.3535,78.907,21.093,13538,105912,4014,27917
+Pairwise_Spearman_Cohens_Kappa,1_All_Missense_CompleteCase,EAS,AlphaMissense vs REVEL,151381,NA,NA,NA,NA,NA,NA,0.5603,0,0.416,88.378,11.622,8163,125625,9389,8204
+Pairwise_Spearman_Cohens_Kappa,1_All_Missense_CompleteCase,EAS,ESM1b vs REVEL,151381,NA,NA,NA,NA,NA,NA,0.5129,0,0.3405,78.715,21.285,12800,106359,28655,3567
+Pairwise_Spearman_Cohens_Kappa,1_All_Missense_CompleteCase,EUR,AlphaMissense vs ESM1b,139470,NA,NA,NA,NA,NA,NA,0.5985,0,0.3612,79.283,20.717,12565,98011,3660,25234
+Pairwise_Spearman_Cohens_Kappa,1_All_Missense_CompleteCase,EUR,AlphaMissense vs REVEL,139470,NA,NA,NA,NA,NA,NA,0.5562,0,0.4226,88.574,11.426,7556,115978,8669,7267
+Pairwise_Spearman_Cohens_Kappa,1_All_Missense_CompleteCase,EUR,ESM1b vs REVEL,139470,NA,NA,NA,NA,NA,NA,0.5123,0,0.339,78.869,21.131,11575,98423,26224,3248
+Pairwise_Spearman_Cohens_Kappa,1_All_Missense_CompleteCase,SAS,AlphaMissense vs ESM1b,158318,NA,NA,NA,NA,NA,NA,0.5885,0,0.3454,79.136,20.864,13379,111908,4049,28982
+Pairwise_Spearman_Cohens_Kappa,1_All_Missense_CompleteCase,SAS,AlphaMissense vs REVEL,158318,NA,NA,NA,NA,NA,NA,0.5524,0,0.4085,88.649,11.351,8032,132316,9396,8574
+Pairwise_Spearman_Cohens_Kappa,1_All_Missense_CompleteCase,SAS,ESM1b vs REVEL,158318,NA,NA,NA,NA,NA,NA,0.507,0,0.3383,79.069,20.931,12915,112266,29446,3691
 Pairwise_Spearman_Cohens_Kappa,2_Common_BA1_CompleteCase (AF>5%),ALL,AlphaMissense vs ESM1b,19111,NA,NA,NA,NA,NA,NA,0.5763,0,0.1968,89.781,10.219,287,16871,149,1804
 Pairwise_Spearman_Cohens_Kappa,2_Common_BA1_CompleteCase (AF>5%),ALL,AlphaMissense vs REVEL,19111,NA,NA,NA,NA,NA,NA,0.185,9.23136357277929e-147,0.2566,97.331,2.669,94,18507,342,168
 Pairwise_Spearman_Cohens_Kappa,2_Common_BA1_CompleteCase (AF>5%),ALL,ESM1b vs REVEL,19111,NA,NA,NA,NA,NA,NA,0.1851,7.659126112115776e-147,0.1449,89.728,10.272,195,16953,1896,67

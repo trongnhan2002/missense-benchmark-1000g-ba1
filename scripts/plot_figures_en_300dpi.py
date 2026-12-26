@@ -46,7 +46,7 @@ AF_BIN_COLORS = ["#0072B2", "#56B4E9", "#009E73", "#E69F00", "#D55E00"]
 # Fixed 5-stage filtering attrition values (verified in Step 1, Step 2, Step 4 metrics)
 ATTRITION_STAGES = [
     ("1. Raw Variants\n(1000G 30x, 23 Chrs)", 128_534_756),
-    ("2. Polymorphic CDS SNVs\n(2,504 Unrelated, PASS)", 1_181_873),
+    ("2. Coding-Sequence SNVs\n(2,504 Unrelated, PASS)", 1_181_873),
     ("3. Unique Missense\n(MANE Select Canonical)", 630_351),
     ("4. Complete-Case Set\n(AM + ESM1b + REVEL)", 594_437),
     ("5. Common Benign BA1\n(AF > 5%, 5-Pop Union)", 33_363),
@@ -161,7 +161,7 @@ def plot_figure1(source_dir: Path, out_dir: Path, dpi: int, formats: list[str]) 
     ax_b.set_xticks(x_b)
     ax_b.set_xticklabels(
         [
-            f"{p}\n(n={int(float(af5_by_pop[p]['Total_Polymorphic_N'])):,})"
+            f"{p}\n(n={int(float(af5_by_pop[p]['Total_Missense_Variants_N'])):,})"
             for p in FIVE_SUPERPOPS
         ],
         fontsize=9.1,
@@ -170,7 +170,7 @@ def plot_figure1(source_dir: Path, out_dir: Path, dpi: int, formats: list[str]) 
     ax_b.set_yticks([0, 20, 40, 60, 80, 100])
     ax_b.set_ylabel("Proportion of Missense Variants (%)")
     ax_b.set_title(
-        "B. Allele Frequency Spectrum Across Five Ancestry Superpopulations",
+        "B. Allele Frequency Spectrum Across Five Ancestry Groups",
         loc="left",
         pad=8,
     )
@@ -286,7 +286,7 @@ def plot_figure2(source_dir: Path, out_dir: Path, dpi: int, formats: list[str]) 
     pair_all = [
         r for r in t4_rows
         if r["Metric_Type"] == "Pairwise_Spearman_Cohens_Kappa"
-        and r["Scope"] == "1_All_Polymorphic_CompleteCase"
+        and r["Scope"] == "1_All_Missense_CompleteCase"
         and r["Superpopulation_Group"] == "ALL"
     ]
 
@@ -314,12 +314,12 @@ def plot_figure2(source_dir: Path, out_dir: Path, dpi: int, formats: list[str]) 
                 mat_comb[i, j] = val
                 annot_mat[i, j] = f"κ = {val:.3f}"
 
-    # 3. Extract Fleiss' kappa across 5 superpopulations (All Polymorphic vs Common BA1)
+    # 3. Extract Fleiss' kappa across 5 ancestry groups (All coding missense vs Common BA1)
     fl_all_map = {
         r["Superpopulation_Group"]: float(r["Fleiss_Kappa"])
         for r in t4_rows
         if r["Metric_Type"] == "MultiModel_Fleiss_Kappa"
-        and r["Scope"] == "1_All_Polymorphic_CompleteCase"
+        and r["Scope"] == "1_All_Missense_CompleteCase"
         and r["Superpopulation_Group"] in FIVE_SUPERPOPS
     }
     fl_ba1_map = {
@@ -476,7 +476,7 @@ def plot_figure2(source_dir: Path, out_dir: Path, dpi: int, formats: list[str]) 
         color="#0072B2",
         edgecolor="black",
         linewidth=0.6,
-        label="All polymorphic missense",
+        label="All coding missense variants",
     )
     b2 = ax_fl.bar(
         x_f + w / 2,
@@ -493,7 +493,7 @@ def plot_figure2(source_dir: Path, out_dir: Path, dpi: int, formats: list[str]) 
     ax_fl.set_ylim(0, 1.05)
     ax_fl.set_ylabel("Multi-Model Fleiss' Kappa (κ)")
     ax_fl.set_title(
-        "C. Multi-Model Concordance (Fleiss' κ) Across Five Superpopulations",
+        "C. Multi-Model Concordance (Fleiss' κ) Across Five Ancestry Groups",
         loc="left",
         pad=8,
     )

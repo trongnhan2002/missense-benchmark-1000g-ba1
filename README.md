@@ -1,6 +1,6 @@
 # missense-benchmark-1000g-ba1
 
-**Multi-Ancestry Evaluation of Inter-Model Concordance and False-Positive Rates of AlphaMissense, ESM1b, and REVEL on Common Benign (BA1) Missense Variants**
+**Evaluation of Concordance and False-Positive Rates of AlphaMissense, ESM1b, and REVEL on Common Benign Missense Variants Across Five Human Populations**
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25650943.svg)](https://doi.org/10.5281/zenodo.25650943)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -18,7 +18,7 @@ This repository provides the complete reproducible bioinformatics pipeline, stan
 | Metric | Value |
 |---|---|
 | Raw 1000G 30x GRCh38 variants (22 autosomes + chrX) | **128,534,756** |
-| Polymorphic CDS SNVs (`2,504` unrelated samples, `PASS`, ±2 bp padded CDS) | **1,181,873** |
+| Coding-sequence SNVs (`2,504` unrelated samples, `PASS`, ±2 bp padded CDS, `AC_ALL ≥ 1`) | **1,181,873** |
 | Unique canonical missense variants (`MANE Select` priority: **71.86%**) | **630,351** across **18,326** genes |
 | Complete-Case set (scored by all 3 AI models) | **594,437** (**94.30%**) |
 | Model coverage on unique missense variants | AlphaMissense **100.00%** \| ESM1b **99.51%** \| REVEL **94.43%** |
@@ -61,7 +61,7 @@ missense-benchmark-1000g-ba1/
 │   ├── Table5_UpSet_6_Discordant_Patterns.csv
 │   ├── Top1000_Discordant_BA1_Variants.csv                # Includes ENST, MANE v1.4 RefSeq, ClinVar rsID/CLNHGVS, HGVSp, AI scores & 5-pop AFs
 │   ├── AF_5Bands_Distribution_5Ancestries.csv             # Underlying data for Figure 1B
-│   └── Source_Data_Complete.xlsx                          # 11-sheet consolidated English workbook (< 300 KB; includes Sensitivity S4 & Audit)
+│   └── Source_Data_Complete.xlsx                          # 11-sheet consolidated English workbook (< 250 KB; includes Sensitivity S5 & Audit S1)
 └── figures/                                               # Pre-rendered 300 DPI English publication previews
     ├── Figure1_English_300dpi.png
     └── Figure2_English_300dpi.png
@@ -71,14 +71,14 @@ missense-benchmark-1000g-ba1/
 
 | File in `source_data/` | Manuscript Reference | Contents |
 |---|---|---|
-| `Table2_Variant_Distribution_BA1.csv` | Manuscript Table 2 & Figure 1B/1C | Missense variant counts across 5 AF bands and BA1 characteristics (ALL + 5 superpopulations) |
-| `Table3_FPR_Default_and_ClinGenSVI.csv` | Manuscript Table 3 | BA1 FPR (%) across 5 superpopulations under Default and ClinGen SVI `PP3` cutoffs |
-| `Table3b_Fisher_Exact_OR_95CI_BHFDR_All128Tests.csv` | Manuscript Table 3 (Complete Statistics) | All 128 primary two-sided Fisher exact tests (48 Default + 80 ClinGen SVI; Ref = EUR) with Crude OR, 95% CI, *P*, BH-FDR |
-| `Table4_Concordance_Spearman_Cohen_Fleiss.csv` | Manuscript Table 5 & Figure 2B/2C | Multi-model Fleiss' $\kappa$ and pairwise Spearman $\rho$ & Cohen's $\kappa$ across all polymorphic and BA1 sets |
-| `Table5_UpSet_6_Discordant_Patterns.csv` | Manuscript Table 6 & Figure 2A | Six discordant conflict patterns plus unanimous all-3-model false-positive UpSet intersection (`n = 176`) |
-| `Top1000_Discordant_BA1_Variants.csv` | Supplementary Table S3 | Top 1,000 discordant BA1 variants ranked by `AF_MAX_5SUPER`, enriched with MANE v1.4 `RefSeq_nuc`/`RefSeq_prot` and ClinVar `rsID`/`CLNHGVS` |
-| `AF_5Bands_Distribution_5Ancestries.csv` | Figure 1B | Exact variant counts and percentages across 5 allele-frequency bands in AFR, AMR, EAS, EUR, and SAS |
-| `Source_Data_Complete.xlsx` | All Main & Supplementary Tables | Consolidated 11-sheet English workbook including **Manuscript Table 4** (Disjoint Target-Only vs. EUR-Only sensitivity analysis, `Sensitivity_Analysis_S4`) and Step 4 Missingness Bias Audit |
+| `Table2_Variant_Distribution_BA1.csv` | Manuscript Table 2, Figure 1C & Supplementary Table S3 | Missense variant counts across 5 AF bands and BA1 characteristics (ALL + 5 ancestry groups) |
+| `Table3_FPR_Default_and_ClinGenSVI.csv` | Manuscript Table 3 & Supplementary Table S4a | BA1 FPR (%) across 5 ancestry groups under Default and ClinGen SVI `PP3` cutoffs |
+| `Table3b_Fisher_Exact_OR_95CI_BHFDR_All128Tests.csv` | Manuscript Table 3 & Supplementary Table S4b | All 128 primary two-sided Fisher exact tests (48 Default + 80 ClinGen SVI; Ref = EUR) with Crude OR, 95% CI, *P*, BH-FDR |
+| `Table4_Concordance_Spearman_Cohen_Fleiss.csv` | Manuscript Table 5, Figure 2B/2C & Supplementary Table S6 | Multi-model Fleiss' $\kappa$ and pairwise Spearman $\rho$ & Cohen's $\kappa$ across all coding missense and BA1 sets |
+| `Table5_UpSet_6_Discordant_Patterns.csv` | Manuscript Table 6, Figure 2A & Supplementary Table S7 | Six discordant conflict patterns plus unanimous all-3-model false-positive UpSet intersection (`n = 176`) |
+| `Top1000_Discordant_BA1_Variants.csv` | Supplementary Table S8 | Top 1,000 discordant BA1 variants ranked by `AF_MAX_5SUPER`, enriched with MANE v1.4 `RefSeq_nuc`/`RefSeq_prot` and ClinVar `rsID`/`CLNHGVS` |
+| `AF_5Bands_Distribution_5Ancestries.csv` | Figure 1B & Supplementary Table S2 | Exact variant counts and percentages across 5 allele-frequency bands in AFR, AMR, EAS, EUR, and SAS |
+| `Source_Data_Complete.xlsx` | Supplementary Dataset S9 (All Main & Supplementary Tables) | Consolidated 11-sheet English workbook including **Manuscript Table 4** (Disjoint Target-Only vs. EUR-Only sensitivity analysis, `Sensitivity_Analysis_S5`) and Step 4 Missingness Bias Audit (`Missingness_Bias_Audit_S1`) |
 
 ---
 
@@ -152,7 +152,7 @@ Execute the six cleaned notebooks in `notebooks/` sequentially:
 1. **`notebooks/Step1_HTTPS_Streaming_CDS_1000G.ipynb`** *(Original Cells 1–9)*
    - Filters `3,202` NYGC samples down to `2,504` unrelated individuals mapped to 5 non-overlapping superpopulations (`AFR`, `AMR`, `EAS`, `EUR`, `SAS`).
    - Builds `CDS_GRCh38_pad2bp.bed` from GENCODE v47 and streams all 23 chromosomes directly over HTTPS via `bcftools` (`-R`, multiallelic split `-m -any`, left-normalization `-f`, SNV filtering, `+fill-tags` per-superpopulation `AF/AC/AN`, genotype drop `-G`), including chrX PAR vs. non-PAR `AN_ALL` ploidy QC.
-   - Output: `Step1_Outputs/step1_cds_af_merged.parquet` (`1,181,873` polymorphic CDS SNVs).
+   - Output: `Step1_Outputs/step1_cds_af_merged.parquet` (`1,181,873` coding-sequence SNVs with `AC_ALL ≥ 1`).
 
 2. **`notebooks/Step2_Missense_MANE_Select_Deduplication.ipynb`** *(Original Cells 10–16)*
    - Intersects CDS SNVs with GRCh38 missense catalog using out-of-core DuckDB and performs strictly **score-agnostic** canonical transcript deduplication (`MANE Select` > `MANE Plus Clinical` > `Ensembl Canonical` > AlphaMissense canonical).
@@ -188,7 +188,7 @@ Execute the six cleaned notebooks in `notebooks/` sequentially:
 ## 7. Authors, Licensing & Citation
 
 ### Authors & Affiliations
-- **Le Tran Trong Nhan**¹\* (Corresponding Author), **Do Thi Thanh Dong**¹, **Nguyen Ly Nhu Huynh**¹, **Do Phu Vinh**³, **Ngo Kien Duc**¹˒²
+- **NHAN TRAN TRONG LE**¹\* (Corresponding Author; Email: `lttnhan.ths.xnyh25@ump.edu.vn`; ORCID: [0009-0009-2448-2896](https://orcid.org/0009-0009-2448-2896)), **DONG THI THANH DO**¹, **HUYNH LY NHU NGUYEN**¹, **VINH PHU DO**³, **DUC KIEN NGO**¹˒²
   1. University of Medicine and Pharmacy at Ho Chi Minh City, Ho Chi Minh City, Vietnam
   2. Thong Nhat Hospital, Ho Chi Minh City, Vietnam
   3. Nguyen Tat Thanh University, Ho Chi Minh City, Vietnam
@@ -200,4 +200,4 @@ Execute the six cleaned notebooks in `notebooks/` sequentially:
   - **Version `v1.0.0` DOI:** [`10.5281/zenodo.25650943`](https://doi.org/10.5281/zenodo.25650943) (Record: [zenodo.org/records/25650943](https://zenodo.org/records/25650943))
   - **Concept DOI (all versions):** [`10.5281/zenodo.25650942`](https://doi.org/10.5281/zenodo.25650942)
 - **Citation:** See [CITATION.cff](CITATION.cff) for machine-readable citation metadata (GitHub "Cite this repository" & FORCE11 compliant), or cite as:
-  > Le Tran Trong, N., Do Thi Thanh, D., Nguyen Ly Nhu, H., Do Phu, V., & Ngo Kien, D. (2026). *missense-benchmark-1000g-ba1: Multi-Ancestry Concordance and False-Positive Rate Evaluation of AlphaMissense, ESM1b, and REVEL on Common Benign (BA1) Missense Variants* (Version v1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25650943
+  > Le, N. T. T., Do, D. T. T., Nguyen, H. L. N., Do, V. P., & Ngo, D. K. (2026). *missense-benchmark-1000g-ba1: Multi-ancestry concordance and false-positive rate evaluation pipeline and source data for AlphaMissense, ESM1b, and REVEL* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25650943
