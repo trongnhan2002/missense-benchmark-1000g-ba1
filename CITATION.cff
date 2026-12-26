@@ -1,0 +1,55 @@
+cff-version: 1.2.0
+title: "missense-benchmark-1000g-ba1: Multi-Ancestry Concordance and False-Positive Rate Evaluation of AlphaMissense, ESM1b, and REVEL on Common Benign (BA1) Missense Variants"
+message: "If you use this pipeline, source data, or visualization scripts in your research, please cite this software repository and the accompanying manuscript."
+type: software
+version: "1.0.0"
+date-released: "2026-12-26"
+license: MIT
+repository-code: "https://github.com/trongnhan2002/missense-benchmark-1000g-ba1"
+keywords:
+  - AlphaMissense
+  - ESM1b
+  - REVEL
+  - missense variants
+  - BA1
+  - ClinGen SVI
+  - 1000 Genomes Project
+  - false-positive rate
+  - inter-model concordance
+  - GRCh38
+authors:
+  - family-names: "Le Tran Trong"
+    given-names: "Nhan"
+    affiliation: "University of Medicine and Pharmacy at Ho Chi Minh City, Ho Chi Minh City, Vietnam"
+  - family-names: "Do Thi Thanh"
+    given-names: "Dong"
+    affiliation: "University of Medicine and Pharmacy at Ho Chi Minh City, Ho Chi Minh City, Vietnam"
+  - family-names: "Nguyen Ly Nhu"
+    given-names: "Huynh"
+    affiliation: "University of Medicine and Pharmacy at Ho Chi Minh City, Ho Chi Minh City, Vietnam"
+  - family-names: "Do Phu"
+    given-names: "Vinh"
+    affiliation: "Nguyen Tat Thanh University, Ho Chi Minh City, Vietnam"
+  - family-names: "Ngo Kien"
+    given-names: "Duc"
+    affiliation: "University of Medicine and Pharmacy at Ho Chi Minh City; Thong Nhat Hospital, Ho Chi Minh City, Vietnam"
+preferred-citation:
+  type: article
+  title: "Evaluation of Concordance and False-Positive Rates of the Artificial Intelligence Models AlphaMissense, ESM1b, and REVEL on Common Benign Missense Variants"
+  year: 2026
+  authors:
+    - family-names: "Le Tran Trong"
+      given-names: "Nhan"
+      affiliation: "University of Medicine and Pharmacy at Ho Chi Minh City, Ho Chi Minh City, Vietnam"
+    - family-names: "Do Thi Thanh"
+      given-names: "Dong"
+      affiliation: "University of Medicine and Pharmacy at Ho Chi Minh City, Ho Chi Minh City, Vietnam"
+    - family-names: "Nguyen Ly Nhu"
+      given-names: "Huynh"
+      affiliation: "University of Medicine and Pharmacy at Ho Chi Minh City, Ho Chi Minh City, Vietnam"
+    - family-names: "Do Phu"
+      given-names: "Vinh"
+      affiliation: "Nguyen Tat Thanh University, Ho Chi Minh City, Vietnam"
+    - family-names: "Ngo Kien"
+      given-names: "Duc"
+      affiliation: "University of Medicine and Pharmacy at Ho Chi Minh City; Thong Nhat Hospital, Ho Chi Minh City, Vietnam"

@@ -1,0 +1,27 @@
+# Pinned core Python dependencies for missense-benchmark-1000g-ba1
+# Recorded from Google Colab Pro execution run (2026-12-25; Python 3.13.18; compatible with Python >= 3.12)
+# Install with: pip install -r environment/requirements.txt
+
+# Tabular & out-of-core data processing
+duckdb==1.3.2
+polars==1.35.2
+pandas==2.2.3
+pyarrow==23.0.1
+numpy==2.4.6
+
+# Statistical testing & concordance metrics
+scipy==1.16.3
+statsmodels==0.15.0
+scikit-learn==1.6.1
+
+# Publication visualization & image processing
+matplotlib==3.10.0
+seaborn==0.13.2
+pillow==13.0.0
+
+# Excel report & source-data export
+openpyxl==3.1.5
+xlsxwriter==3.3.7
+
+# Optional PDF-to-TIFF rasterization (Step 6 Cell 43)
+# pymupdf>=1.25.0

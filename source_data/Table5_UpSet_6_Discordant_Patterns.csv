@@ -1,0 +1,10 @@
+Pattern_Category,UpSet_Combination_Label,Conflict_Pattern,Pred_AlphaMissense,Pred_ESM1b,Pred_REVEL,N_Models_Pred_Patho,All_CompleteCase_N,All_Discordant_Pct,BA1_Any5Superpop_N,BA1_Discordant_Pct,BA1_All_FP_UpSet_Pct
+Discordant_Conflict,Combo 1,AM=B | ESM1b=P | REVEL=B,0,1,0,1,90321,53.36,3210,74.22,71.32
+Discordant_Conflict,Combo 2,AM=P | ESM1b=P | REVEL=B,1,1,0,2,26705,15.78,400,9.25,8.89
+Discordant_Conflict,Combo 3,AM=B | ESM1b=P | REVEL=P,0,1,1,2,22826,13.49,284,6.57,6.31
+Discordant_Conflict,Combo 4,AM=P | ESM1b=B | REVEL=B,1,0,0,1,13789,8.15,261,6.03,5.8
+Discordant_Conflict,Combo 6,AM=B | ESM1b=B | REVEL=P,0,0,1,1,11985,7.08,148,3.42,3.29
+Discordant_Conflict,Combo 7,AM=P | ESM1b=B | REVEL=P,1,0,1,2,3627,2.14,22,0.51,0.49
+Total_Discordant_6Patterns,NA,TOTAL_DISCORDANT,NA,NA,NA,1-2,169253,100,4325,100,96.09
+Unanimous_All3_Pathogenic_FP,Combo 5,AM=P | ESM1b=P | REVEL=P,1,1,1,3,32233,NA,176,NA,3.91
+Total_All_FP_UpSet_7Combos,All 7 Combos,TOTAL_ANY_MODEL_PATHOGENIC,NA,NA,NA,1-3,201486,NA,4501,NA,100.0

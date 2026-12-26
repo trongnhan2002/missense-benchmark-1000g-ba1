@@ -1,0 +1,50 @@
+# ==============================================================================
+# Software, Bioinformatics CLI, and Reference Database Version Lock
+# Repository: missense-benchmark-1000g-ba1
+# Dataset Freeze Date: 2026-12-25 (Google Colab Pro Linux x86_64)
+# ==============================================================================
+
+[Runtime Environment]
+Python_Executed         = 3.13.18 (compatible with Python >= 3.12)
+OS_Platform             = Linux x86_64 (Google Colab Pro)
+Hardware_Recorded       = 2 vCPU | 12.7 GB RAM (DuckDB memory_limit=8GB) | 225.8 GB SSD
+
+[Bioinformatics & Transfer CLI Tools (via micromamba: conda-forge, bioconda)]
+BCFtools                = bcftools 1.25 (with +fill-tags plugin)
+Tabix_HTSlib            = tabix (htslib) 1.25
+BEDTools                = bedtools v2.31.1
+Aria2c                  = aria2 version 1.37.0
+
+[Core Python Libraries (Exact Versions Executed Across Steps 1-6)]
+DuckDB                  = 1.3.2
+Polars                  = 1.35.2
+Pandas                  = 2.2.3
+PyArrow                 = 23.0.1
+NumPy                   = 2.4.6
+SciPy                   = 1.16.3
+statsmodels             = 0.15.0
+scikit-learn            = 1.6.1
+Matplotlib              = 3.10.0
+Seaborn                 = 0.13.2
+Pillow                  = 13.0.0
+OpenPyXL                = 3.1.5
+XlsxWriter              = 3.3.7
+
+[Reference Genome & Population Datasets]
+Reference_Genome        = GRCh38 / hg38 (GRCh38_full_analysis_set_plus_decoy_hla.fa; 22 autosomes + chrX; chrY/chrM excluded)
+1000G_30x_NYGC          = 20201028_3202_raw_GT_with_annot (n = 2,504 unrelated retained; 698 related excluded)
+1000G_Pedigree          = 20130606_g1k_3202_samples_ped_population.txt
+1000G_Unrelated_Panel   = integrated_call_samples_v3.20130502.ALL.panel
+GENCODE_Annotation      = GENCODE Human Release 47 (gencode.v47.annotation.gtf.gz; CDS padded +/- 2 bp)
+MANE_Transcripts        = NCBI MANE GRCh38 Release 1.4 (MANE.GRCh38.v1.4.summary.txt.gz)
+
+[Evaluated AI Predictors & Clinical Benchmark Reference]
+AlphaMissense           = v1.0 (GRCh38; AlphaMissense_hg38.tsv.gz; Cheng et al., Science 2023; Zenodo 8208688)
+ESM1b                   = v1.0 (ALL_hum_isoforms_ESM1b_LLR.zip; Brandes et al., Nat Genet 2023; HuggingFace ntranoslab/esm_variants)
+REVEL                   = v1.3 (GRCh38; revel-v1.3_all_chromosomes.zip; Ioannidis et al., AJHG 2016; Zenodo 7072866)
+ClinVar_GRCh38          = clinvar.vcf.gz (VCF header ##fileDate=2026-12-21; downloaded & locked 2026-12-25)
+
+[Classification Threshold Systems]
+Default_Cutoffs         = AlphaMissense >= 0.564 | ESM1b <= -7.5 | REVEL >= 0.50 (Standard) & >= 0.75 (High-Specificity)
+ClinGen_SVI_PP3         = AlphaMissense (>=0.792 Sup, >=0.906 Mod, >=0.972 Str, >=0.990 VStr) | ESM1b (<=-10.7 Sup, <=-12.2 Mod, <=-14.0 Str) | REVEL (>=0.644 Sup, >=0.773 Mod, >=0.932 Str)
+ClinGen_SVI_References  = REVEL: Pejaver et al., AJHG 2022; AlphaMissense & ESM1b: Bergquist et al., Genet Med 2025
